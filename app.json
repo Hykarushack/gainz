@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "gainz",
+    "slug": "gainz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000",
+        "foregroundImage": "./assets/icon.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.gainz"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
